@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Мини-блог</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать в мини-блог</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('posts_list') }}">Статьи</a>
+            <a href="{{ url_for('add_post') }}">Добавить статью</a>
+        </nav>
+    </header>
+    {% block content %}{% endblock %}
+</body>
+</html>

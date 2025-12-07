@@ -1,0 +1,6 @@
+{% extends "layout.html" %}
+{% block content %}
+    <h2>Приветствие</h2>
+    <p>Добро пожаловать на наш мини-блог!</p>
+    <p><a href="{{ url_for('posts_list') }}">Посмотреть все статьи</a></p>
+{% endblock %}
